@@ -1,0 +1,1122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Business &amp; Marketing Course — Braand School</title>
+<meta name="description" content="Go from zero to brand-boss. A quirky, practical, job-oriented business & digital marketing course by Braand School, Siliguri." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=DM+Sans:ital,wght@0,400;0,500;0,700;1,400&family=Caveat:wght@500;700&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --ink:#0A0E0A;
+  --ink-2:#121812;
+  --ink-3:#1A221A;
+  --lime:#C5F82A;
+  --lime-2:#D9FF57;
+  --green:#1EB954;
+  --green-deep:#0F6B33;
+  --cream:#F4F6F0;
+  --muted:#8B9288;
+  --line:rgba(244,246,240,0.12);
+  --radius-s:14px;
+  --radius-m:22px;
+  --radius-l:32px;
+  --shadow:0 30px 60px -20px rgba(0,0,0,0.55);
+}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  background:var(--ink);
+  color:var(--cream);
+  font-family:'DM Sans', system-ui, sans-serif;
+  font-size:17px;
+  line-height:1.55;
+  -webkit-font-smoothing:antialiased;
+  overflow-x:hidden;
+}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer;border:none;background:none;color:inherit}
+
+/* ========== LAYOUT ========== */
+.container{max-width:1240px;margin:0 auto;padding:0 28px}
+.section{padding:110px 0;position:relative}
+.section-tight{padding:70px 0}
+
+/* ========== NAV ========== */
+.nav{
+  position:sticky;top:0;z-index:50;
+  backdrop-filter:blur(14px);
+  background:rgba(10,14,10,0.72);
+  border-bottom:1px solid var(--line);
+}
+.nav-inner{
+  display:flex;align-items:center;justify-content:space-between;
+  padding:18px 28px;max-width:1240px;margin:0 auto;
+}
+.logo{
+  font-family:'Archivo Black', sans-serif;
+  font-size:22px;letter-spacing:-.5px;
+  display:flex;align-items:center;gap:10px;
+}
+.logo-dot{
+  width:12px;height:12px;border-radius:50%;background:var(--lime);
+  box-shadow:0 0 0 4px rgba(197,248,42,.18);
+}
+.nav-links{display:flex;gap:34px;font-weight:500;font-size:15px}
+.nav-links a{opacity:.82;transition:opacity .2s}
+.nav-links a:hover{opacity:1;color:var(--lime)}
+.nav-cta{
+  padding:11px 20px;border-radius:999px;
+  background:var(--lime);color:var(--ink);
+  font-weight:700;font-size:14px;
+  transition:transform .18s ease;
+}
+.nav-cta:hover{transform:translateY(-2px) rotate(-1deg)}
+
+/* ========== HERO ========== */
+.hero{
+  position:relative;overflow:hidden;
+  padding:90px 0 130px;
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.25fr .9fr;gap:60px;align-items:center;
+}
+.chip{
+  display:inline-flex;align-items:center;gap:8px;
+  padding:8px 14px;border:1px solid var(--line);border-radius:999px;
+  font-size:13px;font-weight:500;color:var(--cream);
+  background:rgba(197,248,42,.04);
+}
+.chip .pulse{width:8px;height:8px;border-radius:50%;background:var(--lime);box-shadow:0 0 0 4px rgba(197,248,42,.22);animation:pulse 1.8s infinite}
+@keyframes pulse{0%,100%{box-shadow:0 0 0 4px rgba(197,248,42,.22)}50%{box-shadow:0 0 0 8px rgba(197,248,42,0)}}
+
+.h-display{
+  font-family:'Bricolage Grotesque', sans-serif;
+  font-weight:800;
+  font-size:clamp(44px, 7vw, 96px);
+  line-height:0.95;letter-spacing:-0.03em;
+  margin:22px 0 26px;
+}
+.h-display em{
+  font-style:normal;
+  background:linear-gradient(180deg, transparent 60%, var(--lime) 60%);
+  padding:0 6px;
+  display:inline-block;
+  transform:rotate(-1.2deg);
+}
+.h-display .handwrite{
+  font-family:'Caveat', cursive;
+  color:var(--lime);font-weight:700;
+  font-size:.7em;display:inline-block;transform:rotate(-4deg) translateY(-6px);
+  margin-right:6px;
+}
+.h-sub{
+  font-size:19px;color:#C8CEC4;max-width:560px;margin-bottom:34px;
+}
+.cta-row{display:flex;gap:14px;flex-wrap:wrap;align-items:center}
+.btn{
+  padding:18px 28px;border-radius:999px;font-weight:700;font-size:15px;
+  display:inline-flex;align-items:center;gap:10px;
+  transition:transform .2s ease, box-shadow .2s;
+}
+.btn-primary{
+  background:var(--lime);color:var(--ink);
+  box-shadow:0 18px 40px -12px rgba(197,248,42,.55);
+}
+.btn-primary:hover{transform:translateY(-3px) rotate(-1deg)}
+.btn-ghost{
+  border:1.5px solid var(--line);color:var(--cream);
+}
+.btn-ghost:hover{border-color:var(--lime);color:var(--lime)}
+
+.hero-meta{
+  display:flex;gap:28px;margin-top:42px;align-items:center;flex-wrap:wrap;
+}
+.avatar-stack{display:flex}
+.avatar-stack .av{
+  width:36px;height:36px;border-radius:50%;
+  border:2px solid var(--ink);margin-left:-10px;
+  display:grid;place-items:center;font-weight:700;color:var(--ink);
+  font-size:13px;
+}
+.avatar-stack .av:first-child{margin-left:0}
+.meta-text{font-size:14px;color:#B3BAAE}
+.meta-text strong{color:var(--cream)}
+
+/* Hero right card */
+.hero-card{
+  position:relative;
+  background:var(--ink-2);
+  border:1px solid var(--line);
+  border-radius:var(--radius-l);
+  padding:28px;
+  box-shadow:var(--shadow);
+  transform:rotate(1deg);
+}
+.hero-card::before{
+  content:"";position:absolute;inset:0;border-radius:var(--radius-l);
+  background:radial-gradient(600px 200px at 80% -20%, rgba(197,248,42,0.18), transparent 60%);
+  pointer-events:none;
+}
+.hero-card-title{
+  font-family:'Archivo Black', sans-serif;font-size:18px;margin-bottom:18px;
+}
+.mini-stat{
+  display:flex;align-items:center;justify-content:space-between;
+  padding:14px 16px;border-radius:14px;margin-bottom:10px;
+  background:rgba(244,246,240,.04);
+  border:1px solid var(--line);
+}
+.mini-stat .num{font-family:'Archivo Black',sans-serif;color:var(--lime);font-size:22px}
+.mini-stat .lbl{font-size:13px;color:#B3BAAE}
+.hero-card-foot{
+  margin-top:18px;padding-top:18px;border-top:1px dashed var(--line);
+  display:flex;align-items:center;gap:12px;font-size:13px;color:#B3BAAE;
+}
+
+/* Floating stickers */
+.sticker{
+  position:absolute;font-family:'Caveat',cursive;font-weight:700;
+  padding:10px 16px;border-radius:14px;font-size:18px;line-height:1;
+  box-shadow:0 18px 36px -10px rgba(0,0,0,.5);
+  white-space:nowrap;z-index:2;
+}
+.sticker-1{top:10%;right:-2%;background:var(--lime);color:var(--ink);transform:rotate(6deg)}
+.sticker-2{bottom:8%;left:42%;background:var(--cream);color:var(--ink);transform:rotate(-4deg)}
+.sticker-3{top:55%;right:44%;background:var(--green);color:var(--ink);transform:rotate(3deg);font-family:'DM Sans';font-weight:700;font-size:14px}
+
+/* Blob */
+.blob{position:absolute;border-radius:50%;filter:blur(80px);opacity:.35;z-index:0}
+.blob-1{width:480px;height:480px;background:var(--green);top:-150px;left:-150px}
+.blob-2{width:380px;height:380px;background:var(--lime);bottom:-150px;right:-100px;opacity:.18}
+
+/* ========== MARQUEE ========== */
+.marquee{
+  background:var(--lime);color:var(--ink);
+  padding:18px 0;overflow:hidden;border-top:2px solid var(--ink);border-bottom:2px solid var(--ink);
+}
+.marquee-track{
+  display:flex;gap:60px;animation:scroll 28s linear infinite;white-space:nowrap;
+  font-family:'Archivo Black',sans-serif;font-size:22px;letter-spacing:-.02em;
+}
+.marquee-track span{display:flex;align-items:center;gap:60px}
+.marquee-track .dot{width:10px;height:10px;background:var(--ink);border-radius:50%}
+@keyframes scroll{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}
+
+/* ========== STATS ========== */
+.stats-grid{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:24px;
+}
+.stat{
+  padding:34px 28px;border-radius:var(--radius-m);
+  background:var(--ink-2);border:1px solid var(--line);
+  position:relative;overflow:hidden;
+}
+.stat:nth-child(2){background:var(--lime);color:var(--ink);border-color:var(--lime)}
+.stat:nth-child(2) .stat-num,.stat:nth-child(2) .stat-lbl{color:var(--ink)}
+.stat-num{
+  font-family:'Archivo Black',sans-serif;font-size:54px;line-height:1;color:var(--lime);letter-spacing:-.02em;
+}
+.stat-lbl{margin-top:10px;font-size:15px;color:#B3BAAE}
+
+/* ========== SECTION HEADINGS ========== */
+.eyebrow{
+  display:inline-flex;align-items:center;gap:10px;
+  font-family:'Caveat',cursive;color:var(--lime);font-size:24px;
+  margin-bottom:14px;
+}
+.eyebrow::before{content:"";width:36px;height:2px;background:var(--lime);display:inline-block}
+.h-section{
+  font-family:'Bricolage Grotesque',sans-serif;font-weight:800;
+  font-size:clamp(34px, 4.4vw, 58px);line-height:1.02;letter-spacing:-.025em;
+  max-width:820px;
+}
+.h-section em{
+  font-style:normal;color:var(--lime);font-family:'Caveat',cursive;
+  font-weight:700;letter-spacing:0;
+}
+.section-lead{max-width:620px;color:#B3BAAE;margin-top:18px;font-size:18px}
+.section-head{margin-bottom:60px}
+.section-head.center{text-align:center;margin-inline:auto}
+.section-head.center .h-section,.section-head.center .section-lead{margin-inline:auto}
+
+/* ========== CURRICULUM ========== */
+.curriculum-grid{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:22px;
+}
+.module{
+  padding:30px;border-radius:var(--radius-m);
+  background:var(--ink-2);border:1px solid var(--line);
+  transition:transform .25s ease, border-color .25s ease;
+  position:relative;overflow:hidden;
+}
+.module::before{
+  content:attr(data-num);
+  position:absolute;top:18px;right:22px;
+  font-family:'Archivo Black',sans-serif;font-size:56px;color:rgba(197,248,42,.08);line-height:1;
+}
+.module:hover{transform:translateY(-6px) rotate(-.5deg);border-color:var(--lime)}
+.module-icon{
+  width:52px;height:52px;border-radius:14px;
+  background:var(--ink-3);display:grid;place-items:center;margin-bottom:20px;
+  font-size:26px;
+}
+.module h3{
+  font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:22px;
+  margin-bottom:10px;letter-spacing:-.01em;
+}
+.module p{color:#B3BAAE;font-size:15px}
+.module .tags{margin-top:18px;display:flex;flex-wrap:wrap;gap:6px}
+.module .tag{
+  font-size:12px;padding:5px 10px;border-radius:999px;
+  background:rgba(197,248,42,.08);color:var(--lime);font-weight:500;
+}
+
+/* Highlighted module */
+.module.featured{background:var(--lime);color:var(--ink);border-color:var(--lime)}
+.module.featured p{color:var(--ink)}
+.module.featured .module-icon{background:var(--ink)}
+.module.featured::before{color:rgba(10,14,10,.08)}
+.module.featured .tag{background:var(--ink);color:var(--lime)}
+
+/* ========== WHY ========== */
+.why-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:50px;align-items:center}
+.why-list{display:grid;gap:18px}
+.why-item{
+  display:flex;gap:18px;padding:20px;border-radius:var(--radius-s);
+  background:var(--ink-2);border:1px solid var(--line);
+}
+.why-icon{
+  width:44px;height:44px;border-radius:12px;flex-shrink:0;
+  background:var(--lime);color:var(--ink);display:grid;place-items:center;font-weight:900;
+}
+.why-item h4{font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:18px;margin-bottom:6px}
+.why-item p{color:#B3BAAE;font-size:15px}
+
+.why-visual{
+  position:relative;aspect-ratio:1/1;border-radius:var(--radius-l);
+  background:linear-gradient(135deg, var(--green-deep), var(--ink-3));
+  overflow:hidden;border:1px solid var(--line);
+}
+.why-visual-center{
+  position:absolute;inset:0;display:grid;place-items:center;padding:40px;text-align:center;
+}
+.why-visual-center h3{
+  font-family:'Archivo Black',sans-serif;font-size:clamp(48px,6vw,78px);
+  color:var(--lime);line-height:.95;letter-spacing:-.02em;
+}
+.why-visual-center p{margin-top:16px;color:#E1E6D9}
+.orbit{
+  position:absolute;width:100%;height:100%;top:0;left:0;
+}
+.orbit span{
+  position:absolute;background:var(--lime);color:var(--ink);font-weight:800;
+  padding:10px 16px;border-radius:14px;font-size:13px;
+  font-family:'DM Sans';
+}
+.orbit span:nth-child(1){top:8%;left:10%;transform:rotate(-8deg)}
+.orbit span:nth-child(2){bottom:10%;right:12%;transform:rotate(6deg);background:var(--cream)}
+.orbit span:nth-child(3){top:50%;left:6%;transform:rotate(4deg);background:var(--ink);color:var(--lime);border:1px solid var(--lime)}
+.orbit span:nth-child(4){top:18%;right:6%;transform:rotate(-5deg);background:var(--cream)}
+
+/* ========== INSTRUCTORS ========== */
+.instructors-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.inst-card{
+  border-radius:var(--radius-m);background:var(--ink-2);border:1px solid var(--line);
+  overflow:hidden;transition:transform .25s ease;
+}
+.inst-card:hover{transform:translateY(-6px)}
+.inst-photo{
+  aspect-ratio:4/5;position:relative;background:linear-gradient(180deg, var(--green-deep), var(--ink));
+  display:grid;place-items:center;
+  font-family:'Archivo Black',sans-serif;font-size:88px;color:rgba(197,248,42,.6);
+}
+.inst-photo .badge{
+  position:absolute;bottom:14px;left:14px;padding:6px 12px;border-radius:999px;
+  background:var(--lime);color:var(--ink);font-size:12px;font-weight:700;
+}
+.inst-body{padding:24px}
+.inst-body h4{font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:22px;letter-spacing:-.01em}
+.inst-role{color:var(--lime);font-size:14px;font-weight:500;margin:4px 0 14px}
+.inst-body p{color:#B3BAAE;font-size:14px}
+
+/* ========== STUDENT WORK ========== */
+.work-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.work-card{
+  aspect-ratio:1/1.1;border-radius:var(--radius-m);overflow:hidden;position:relative;
+  background:var(--ink-2);border:1px solid var(--line);
+  padding:22px;display:flex;flex-direction:column;justify-content:space-between;
+  transition:transform .25s ease;
+}
+.work-card:hover{transform:rotate(-1deg) scale(1.02)}
+.work-card .brand{
+  font-family:'Archivo Black',sans-serif;font-size:28px;line-height:1;
+}
+.work-card .desc{font-size:13px;color:#B3BAAE}
+.work-card .student{font-size:12px;font-weight:600;color:var(--lime)}
+.work-card.v1{background:var(--lime);color:var(--ink);border-color:var(--lime)}
+.work-card.v1 .desc,.work-card.v1 .student{color:rgba(10,14,10,.7)}
+.work-card.v1 .student{color:var(--ink);font-weight:800}
+.work-card.v2{background:var(--cream);color:var(--ink)}
+.work-card.v2 .desc{color:rgba(10,14,10,.6)}
+.work-card.v2 .student{color:var(--green-deep)}
+.work-card.v3{background:var(--green);color:var(--ink)}
+.work-card.v3 .desc{color:rgba(10,14,10,.7)}
+.work-card.v3 .student{color:var(--ink)}
+
+/* ========== ACHIEVEMENTS ========== */
+.ach-grid{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:22px;
+}
+.ach{
+  padding:32px;border-radius:var(--radius-m);
+  background:var(--ink-2);border:1px solid var(--line);
+}
+.ach-icon{font-size:34px;margin-bottom:18px}
+.ach h3{font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:24px;margin-bottom:8px}
+.ach p{color:#B3BAAE;font-size:15px}
+.ach-stat{
+  display:flex;align-items:baseline;gap:8px;margin-top:18px;
+}
+.ach-stat .big{font-family:'Archivo Black',sans-serif;font-size:42px;color:var(--lime);line-height:1}
+.ach-stat .sml{font-size:14px;color:#B3BAAE}
+
+/* ========== TESTIMONIALS ========== */
+.test-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.test{
+  padding:32px;border-radius:var(--radius-m);
+  background:var(--ink-2);border:1px solid var(--line);position:relative;
+}
+.test-quote{
+  font-family:'Bricolage Grotesque',sans-serif;font-size:20px;line-height:1.4;font-weight:600;
+  letter-spacing:-.01em;margin-bottom:24px;
+}
+.test-quote::before{content:"“";font-size:60px;color:var(--lime);line-height:1;display:block;font-family:'Archivo Black',sans-serif}
+.test-meta{display:flex;align-items:center;gap:12px;padding-top:20px;border-top:1px dashed var(--line)}
+.test-av{
+  width:42px;height:42px;border-radius:50%;
+  display:grid;place-items:center;font-weight:800;color:var(--ink);font-size:15px;
+}
+.test-name{font-weight:700;font-size:15px}
+.test-role{font-size:13px;color:#B3BAAE}
+
+/* ========== PRICING ========== */
+.price-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;align-items:stretch}
+.price{
+  padding:34px;border-radius:var(--radius-m);
+  background:var(--ink-2);border:1px solid var(--line);
+  display:flex;flex-direction:column;
+  position:relative;transition:transform .25s ease;
+}
+.price:hover{transform:translateY(-4px)}
+.price-tag{
+  font-size:13px;text-transform:uppercase;letter-spacing:.1em;font-weight:700;color:#B3BAAE;
+}
+.price-name{font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:28px;margin:8px 0 18px;letter-spacing:-.01em}
+.price-amount{display:flex;align-items:baseline;gap:6px;margin-bottom:24px}
+.price-amount .amt{font-family:'Archivo Black',sans-serif;font-size:44px;color:var(--lime);line-height:1}
+.price-amount .per{color:#B3BAAE;font-size:14px}
+.price ul{list-style:none;margin-bottom:28px;display:grid;gap:12px;flex:1}
+.price li{display:flex;gap:10px;font-size:14.5px;color:#E1E6D9}
+.price li::before{content:"✓";color:var(--lime);font-weight:900;flex-shrink:0}
+.price .btn{justify-content:center;width:100%}
+.price.highlight{
+  background:var(--lime);color:var(--ink);border-color:var(--lime);
+  transform:translateY(-12px);
+}
+.price.highlight:hover{transform:translateY(-16px)}
+.price.highlight .price-tag{color:rgba(10,14,10,.7)}
+.price.highlight .price-amount .amt{color:var(--ink)}
+.price.highlight .price-amount .per{color:rgba(10,14,10,.7)}
+.price.highlight li{color:rgba(10,14,10,.85)}
+.price.highlight li::before{color:var(--ink)}
+.price.highlight .btn-primary{background:var(--ink);color:var(--lime);box-shadow:none}
+.price-badge{
+  position:absolute;top:-14px;right:20px;padding:6px 12px;border-radius:999px;
+  font-size:12px;font-weight:800;background:var(--ink);color:var(--lime);
+}
+
+/* ========== FAQ ========== */
+.faq-grid{max-width:820px;margin:0 auto;display:grid;gap:14px}
+.faq{
+  border-radius:18px;background:var(--ink-2);border:1px solid var(--line);
+  overflow:hidden;
+}
+.faq summary{
+  list-style:none;cursor:pointer;
+  padding:22px 26px;display:flex;justify-content:space-between;align-items:center;gap:18px;
+  font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:18px;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{
+  content:"+";font-family:'Archivo Black',sans-serif;font-size:24px;color:var(--lime);
+  transition:transform .2s;
+}
+.faq[open] summary::after{transform:rotate(45deg)}
+.faq-body{padding:0 26px 26px;color:#B3BAAE;font-size:15.5px}
+
+/* ========== CONTACT / FORM ========== */
+.contact{
+  background:var(--lime);color:var(--ink);
+  border-radius:var(--radius-l);padding:70px 60px;
+  position:relative;overflow:hidden;
+}
+.contact::before{
+  content:"";position:absolute;inset:0;
+  background:
+    radial-gradient(400px 200px at 90% 10%, rgba(10,14,10,.08), transparent 70%),
+    radial-gradient(400px 200px at 10% 90%, rgba(10,14,10,.08), transparent 70%);
+}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;position:relative;z-index:1}
+.contact h2{
+  font-family:'Bricolage Grotesque',sans-serif;font-weight:800;
+  font-size:clamp(36px,4.6vw,60px);line-height:1;letter-spacing:-.025em;
+}
+.contact h2 em{font-style:normal;font-family:'Caveat',cursive;color:var(--ink);text-decoration:underline wavy 3px;text-underline-offset:8px}
+.contact p{margin-top:18px;font-size:17px;color:rgba(10,14,10,.78);max-width:420px}
+.contact-info{margin-top:32px;display:grid;gap:14px}
+.contact-info div{display:flex;gap:12px;align-items:center;font-weight:600}
+.contact-info .ci-ico{width:36px;height:36px;border-radius:10px;background:var(--ink);color:var(--lime);display:grid;place-items:center}
+
+.form{
+  background:var(--ink);color:var(--cream);padding:36px;border-radius:var(--radius-m);
+}
+.form h3{font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:22px;margin-bottom:6px}
+.form p.sub{color:#B3BAAE;font-size:14px;margin-bottom:22px}
+.field{margin-bottom:14px}
+.field label{display:block;font-size:13px;color:#B3BAAE;margin-bottom:6px;font-weight:500}
+.field input,.field select,.field textarea{
+  width:100%;padding:14px 16px;border-radius:12px;
+  background:var(--ink-2);border:1px solid var(--line);color:var(--cream);
+  font-family:inherit;font-size:15px;
+  transition:border-color .2s;
+}
+.field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--lime)}
+.field textarea{min-height:90px;resize:vertical}
+.form .btn{width:100%;justify-content:center;margin-top:6px}
+
+/* ========== FOOTER ========== */
+.foot{
+  padding:70px 0 40px;border-top:1px solid var(--line);
+}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:40px;margin-bottom:40px}
+.foot h5{font-family:'Archivo Black',sans-serif;font-size:14px;letter-spacing:.04em;margin-bottom:16px}
+.foot ul{list-style:none;display:grid;gap:10px}
+.foot a{color:#B3BAAE;font-size:14px;transition:color .2s}
+.foot a:hover{color:var(--lime)}
+.foot-brand p{color:#B3BAAE;font-size:14px;max-width:300px;margin-top:14px}
+.foot-bottom{
+  padding-top:30px;border-top:1px dashed var(--line);
+  display:flex;justify-content:space-between;align-items:center;font-size:13px;color:#8B9288;
+  flex-wrap:wrap;gap:16px;
+}
+
+/* ========== RESPONSIVE ========== */
+@media (max-width: 980px){
+  .hero-grid,.why-grid,.contact-grid{grid-template-columns:1fr;gap:40px}
+  .stats-grid{grid-template-columns:repeat(2,1fr)}
+  .curriculum-grid,.instructors-grid,.ach-grid,.test-grid,.price-grid{grid-template-columns:1fr 1fr}
+  .work-grid{grid-template-columns:1fr 1fr}
+  .foot-grid{grid-template-columns:1fr 1fr;gap:30px}
+  .nav-links{display:none}
+  .contact{padding:50px 30px}
+  .section{padding:80px 0}
+  .price.highlight{transform:none}
+}
+@media (max-width: 620px){
+  .stats-grid,.curriculum-grid,.instructors-grid,.ach-grid,.test-grid,.price-grid,.work-grid{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr}
+  .sticker-1,.sticker-2,.sticker-3{display:none}
+  .h-display{font-size:clamp(40px,10vw,60px)}
+}
+
+/* utility */
+.hl{background:var(--lime);color:var(--ink);padding:2px 8px;border-radius:6px;display:inline-block;transform:rotate(-1.5deg);font-weight:800}
+.strike{text-decoration:line-through;color:#8B9288}
+</style>
+</head>
+<body>
+
+<!-- ============ NAV ============ -->
+<nav class="nav" aria-label="Primary">
+  <div class="nav-inner">
+    <a class="logo" href="#top">
+      <span class="logo-dot"></span>
+      BRAAND<span style="color:var(--lime)">.</span>SCHOOL
+    </a>
+    <div class="nav-links" role="navigation">
+      <a href="#curriculum">Curriculum</a>
+      <a href="#mentors">Mentors</a>
+      <a href="#work">Student Work</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#faq">FAQ</a>
+    </div>
+    <a href="#enroll" class="nav-cta">Enroll Now →</a>
+  </div>
+</nav>
+
+<!-- ============ HERO ============ -->
+<header class="hero" id="top">
+  <div class="blob blob-1"></div>
+  <div class="blob blob-2"></div>
+  <div class="container">
+    <div class="hero-grid">
+      <div style="position:relative">
+        <span class="chip"><span class="pulse"></span> Batch starts June 2 · Only 18 seats</span>
+        <h1 class="h-display">
+          <span class="handwrite">Go from</span> zero<br/>
+          to <em>brand-boss</em>.<br/>
+          Built for <em>real</em> work.
+        </h1>
+        <p class="h-sub">
+          A job-oriented <strong style="color:var(--cream)">Business &amp; Marketing course</strong> that teaches you to launch brands, run campaigns, and actually get paid for it — with AI in every class, 1:1 mentors, and tiny-class energy in the heart of Siliguri.
+        </p>
+        <div class="cta-row">
+          <a href="#enroll" class="btn btn-primary">Grab a seat →</a>
+          <a href="#curriculum" class="btn btn-ghost">Peek at the curriculum</a>
+        </div>
+        <div class="hero-meta">
+          <div class="avatar-stack">
+            <div class="av" style="background:var(--lime)">R</div>
+            <div class="av" style="background:var(--cream)">A</div>
+            <div class="av" style="background:var(--green)">K</div>
+            <div class="av" style="background:var(--lime)">S</div>
+          </div>
+          <div class="meta-text">
+            <strong>500+ students</strong> already building brands · ⭐️ 4.9 rating
+          </div>
+        </div>
+      </div>
+
+      <div style="position:relative">
+        <div class="sticker sticker-1">AI-first classes ✦</div>
+        <div class="sticker sticker-2">Tiny batches ✌️</div>
+        <div class="sticker sticker-3">100% hands-on</div>
+
+        <div class="hero-card">
+          <div class="hero-card-title">📦 What's in the box</div>
+          <div class="mini-stat"><div><div class="num">12</div><div class="lbl">Modules</div></div><div class="num">🎓</div></div>
+          <div class="mini-stat"><div><div class="num">6 mo</div><div class="lbl">Duration</div></div><div class="num">⚡️</div></div>
+          <div class="mini-stat"><div><div class="num">1:8</div><div class="lbl">Mentor ratio</div></div><div class="num">🤝</div></div>
+          <div class="mini-stat"><div><div class="num">10+</div><div class="lbl">Live brand projects</div></div><div class="num">🚀</div></div>
+          <div class="hero-card-foot">
+            <span style="background:var(--lime);color:var(--ink);padding:4px 10px;border-radius:999px;font-weight:800;font-size:12px">NEW</span>
+            Meta &amp; Google Ad certifications included
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- ============ MARQUEE ============ -->
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track">
+    <span>SEO <span class="dot"></span> META ADS <span class="dot"></span> GOOGLE ADS <span class="dot"></span> BRANDING <span class="dot"></span> COPYWRITING <span class="dot"></span> ANALYTICS <span class="dot"></span> WORDPRESS <span class="dot"></span> AI MARKETING <span class="dot"></span> EMAIL <span class="dot"></span> SOCIAL </span>
+    <span>SEO <span class="dot"></span> META ADS <span class="dot"></span> GOOGLE ADS <span class="dot"></span> BRANDING <span class="dot"></span> COPYWRITING <span class="dot"></span> ANALYTICS <span class="dot"></span> WORDPRESS <span class="dot"></span> AI MARKETING <span class="dot"></span> EMAIL <span class="dot"></span> SOCIAL </span>
+  </div>
+</div>
+
+<!-- ============ STATS ============ -->
+<section class="section section-tight">
+  <div class="container">
+    <div class="stats-grid">
+      <div class="stat"><div class="stat-num">500+</div><div class="stat-lbl">Students trained since 2021</div></div>
+      <div class="stat"><div class="stat-num">120+</div><div class="stat-lbl">Brands built by our students</div></div>
+      <div class="stat"><div class="stat-num">92%</div><div class="stat-lbl">Get hired or freelance in 6 months</div></div>
+      <div class="stat"><div class="stat-num">4.9★</div><div class="stat-lbl">Average student rating</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CURRICULUM ============ -->
+<section class="section" id="curriculum">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">the curriculum</span>
+      <h2 class="h-section">12 modules. <em>zero fluff.</em><br/>All the juicy stuff.</h2>
+      <p class="section-lead">Every module includes live projects, AI tools, guest sessions from working marketers, and a piece you'll ship to your portfolio.</p>
+    </div>
+
+    <div class="curriculum-grid">
+      <div class="module" data-num="01">
+        <div class="module-icon">🎯</div>
+        <h3>Branding Foundations</h3>
+        <p>Positioning, identity, tone-of-voice, and how to build a brand people actually remember.</p>
+        <div class="tags"><span class="tag">Strategy</span><span class="tag">Identity</span></div>
+      </div>
+      <div class="module featured" data-num="02">
+        <div class="module-icon">🤖</div>
+        <h3>AI for Marketers</h3>
+        <p>ChatGPT, Midjourney, Claude, and automation stacks to 10× your output. Taught in every module.</p>
+        <div class="tags"><span class="tag">AI</span><span class="tag">Automation</span></div>
+      </div>
+      <div class="module" data-num="03">
+        <div class="module-icon">📱</div>
+        <h3>Social Media Marketing</h3>
+        <p>Instagram, YouTube Shorts, LinkedIn — content frameworks that get seen, saved, and shared.</p>
+        <div class="tags"><span class="tag">Instagram</span><span class="tag">YouTube</span></div>
+      </div>
+      <div class="module" data-num="04">
+        <div class="module-icon">🔍</div>
+        <h3>SEO &amp; Content</h3>
+        <p>Rank on Google with research, on-page, technical, and AI-assisted content pipelines.</p>
+        <div class="tags"><span class="tag">On-page</span><span class="tag">Link building</span></div>
+      </div>
+      <div class="module" data-num="05">
+        <div class="module-icon">💸</div>
+        <h3>Meta &amp; Google Ads</h3>
+        <p>Run live ad budgets on real campaigns. Earn official Meta &amp; Google certifications.</p>
+        <div class="tags"><span class="tag">Meta</span><span class="tag">Google</span></div>
+      </div>
+      <div class="module" data-num="06">
+        <div class="module-icon">✍️</div>
+        <h3>Copywriting that Converts</h3>
+        <p>Hooks, frameworks, long-form, emails, landing pages. Sell without sounding salesy.</p>
+        <div class="tags"><span class="tag">Copy</span><span class="tag">Email</span></div>
+      </div>
+      <div class="module" data-num="07">
+        <div class="module-icon">📊</div>
+        <h3>Analytics &amp; Data</h3>
+        <p>GA4, Meta Pixel, Looker Studio. Read the numbers, tell a story, fix what's broken.</p>
+        <div class="tags"><span class="tag">GA4</span><span class="tag">Dashboards</span></div>
+      </div>
+      <div class="module" data-num="08">
+        <div class="module-icon">🌐</div>
+        <h3>Website &amp; WordPress</h3>
+        <p>Build conversion-ready websites &amp; landing pages with WordPress, Elementor, and AI builders.</p>
+        <div class="tags"><span class="tag">WordPress</span><span class="tag">CRO</span></div>
+      </div>
+      <div class="module" data-num="09">
+        <div class="module-icon">🎥</div>
+        <h3>Video &amp; Reels</h3>
+        <p>Scripting, shooting, editing short-form content that stops the scroll.</p>
+        <div class="tags"><span class="tag">Reels</span><span class="tag">Capcut</span></div>
+      </div>
+      <div class="module" data-num="10">
+        <div class="module-icon">💼</div>
+        <h3>Business &amp; Entrepreneurship</h3>
+        <p>Build offers, price right, pitch clients, and run a tiny marketing business.</p>
+        <div class="tags"><span class="tag">Pitching</span><span class="tag">Pricing</span></div>
+      </div>
+      <div class="module" data-num="11">
+        <div class="module-icon">🧰</div>
+        <h3>Freelance &amp; Portfolio</h3>
+        <p>Land your first 5 clients, build a personal brand, own your Upwork &amp; LinkedIn.</p>
+        <div class="tags"><span class="tag">Freelance</span><span class="tag">Portfolio</span></div>
+      </div>
+      <div class="module" data-num="12">
+        <div class="module-icon">🚀</div>
+        <h3>Capstone: Launch a Brand</h3>
+        <p>Ship a real brand end-to-end — strategy, website, ads, socials, measured outcomes.</p>
+        <div class="tags"><span class="tag">Capstone</span><span class="tag">Live Project</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ WHY ============ -->
+<section class="section" style="background:var(--ink-2)">
+  <div class="container">
+    <div class="why-grid">
+      <div>
+        <span class="eyebrow">why braand school</span>
+        <h2 class="h-section">We teach <em>marketing</em><br/>like it's <span class="hl">2026</span> — because it is.</h2>
+        <p class="section-lead">Most marketing courses read from 2018 textbooks. Ours is rebuilt every semester with current tools, current platforms, and actual brands paying us for results.</p>
+
+        <div class="why-list" style="margin-top:34px">
+          <div class="why-item">
+            <div class="why-icon">⚡</div>
+            <div><h4>Tiny batches, mentor-led</h4><p>Max 18 learners per batch. 1:8 mentor ratio. No ghosted DMs.</p></div>
+          </div>
+          <div class="why-item">
+            <div class="why-icon">🧪</div>
+            <div><h4>Learn by doing (a lot)</h4><p>Every module has a real brief from a real brand. Your work ships.</p></div>
+          </div>
+          <div class="why-item">
+            <div class="why-icon">🎯</div>
+            <div><h4>Placement + freelance support</h4><p>CV reviews, mock interviews, client-landing playbook, hiring network.</p></div>
+          </div>
+          <div class="why-item">
+            <div class="why-icon">🌱</div>
+            <div><h4>Built for North Bengal</h4><p>Physical campus in Siliguri, remote-friendly batches, lifetime alumni access.</p></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="why-visual">
+        <div class="orbit">
+          <span>SEO ✦</span>
+          <span>Ads 💸</span>
+          <span>AI 🤖</span>
+          <span>Brand 🎯</span>
+        </div>
+        <div class="why-visual-center">
+          <h3>Ship Real<br/>Brands.</h3>
+          <p>Not sample case-studies from 2014.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ INSTRUCTORS ============ -->
+<section class="section" id="mentors">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">meet the mentors</span>
+      <h2 class="h-section">Taught by people who <em>actually do</em> this.</h2>
+      <p class="section-lead">Working marketers, founders, and designers from Siliguri, Kolkata, and Bengaluru — the ones shipping campaigns while they teach you.</p>
+    </div>
+
+    <div class="instructors-grid">
+      <div class="inst-card">
+        <div class="inst-photo"><span>A</span><div class="badge">Lead Mentor</div></div>
+        <div class="inst-body">
+          <h4>Arjun Dutta</h4>
+          <div class="inst-role">Founder · Branding &amp; Strategy</div>
+          <p>Built 40+ brands across India. Ex-ad agency strategist. Will rewrite your positioning twice before lunch.</p>
+        </div>
+      </div>
+      <div class="inst-card">
+        <div class="inst-photo"><span>P</span><div class="badge">Ads Lead</div></div>
+        <div class="inst-body">
+          <h4>Priyanka Sen</h4>
+          <div class="inst-role">Meta &amp; Google Ads Specialist</div>
+          <p>Runs ₹2Cr+ ad budgets/month. Google-certified. Obsessed with ROAS and decent coffee.</p>
+        </div>
+      </div>
+      <div class="inst-card">
+        <div class="inst-photo"><span>K</span><div class="badge">Content Coach</div></div>
+        <div class="inst-body">
+          <h4>Karan Malhotra</h4>
+          <div class="inst-role">Content &amp; SEO Lead</div>
+          <p>Ranked 200+ pages on page one. Writes like a human, ships like a machine. AI-workflow nerd.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ STUDENT WORK ============ -->
+<section class="section" style="background:var(--ink-2)" id="work">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">built in class</span>
+      <h2 class="h-section">Real brands. Real students. <em>Real launches.</em></h2>
+      <p class="section-lead">Every batch ships brands during the course — these are a few that went live with real customers, not pretend ones.</p>
+    </div>
+
+    <div class="work-grid">
+      <div class="work-card v1">
+        <div class="brand">TEALOOM</div>
+        <div>
+          <div class="desc">Organic tea brand for Gen-Z, 8k followers in 3 months.</div>
+          <div class="student">— Riya, Batch 07</div>
+        </div>
+      </div>
+      <div class="work-card v2">
+        <div class="brand">STRIDE</div>
+        <div>
+          <div class="desc">D2C sneaker label, 420% ROAS on first Meta campaign.</div>
+          <div class="student">— Aayush, Batch 06</div>
+        </div>
+      </div>
+      <div class="work-card">
+        <div class="brand" style="color:var(--lime)">MOMO+</div>
+        <div>
+          <div class="desc">Siliguri food brand, ranked #1 local SEO in 90 days.</div>
+          <div class="student">— Karishma, Batch 08</div>
+        </div>
+      </div>
+      <div class="work-card v3">
+        <div class="brand">BLOOM.</div>
+        <div>
+          <div class="desc">Skincare startup, hit 10k INR/day on day 30.</div>
+          <div class="student">— Sneha, Batch 05</div>
+        </div>
+      </div>
+      <div class="work-card">
+        <div class="brand" style="color:var(--lime)">LOFT</div>
+        <div>
+          <div class="desc">Furniture brand, 1.2M reel views in the first month.</div>
+          <div class="student">— Dev, Batch 07</div>
+        </div>
+      </div>
+      <div class="work-card v1">
+        <div class="brand">NYMB</div>
+        <div>
+          <div class="desc">Music label, 25k+ Spotify monthly listeners.</div>
+          <div class="student">— Rahul, Batch 06</div>
+        </div>
+      </div>
+      <div class="work-card v2">
+        <div class="brand">KITES</div>
+        <div>
+          <div class="desc">Kids-ed startup, 3k sign-ups in launch week.</div>
+          <div class="student">— Ananya, Batch 08</div>
+        </div>
+      </div>
+      <div class="work-card">
+        <div class="brand" style="color:var(--lime)">+ 112 more</div>
+        <div>
+          <div class="desc">Browse the full gallery of student brands.</div>
+          <div class="student">→ See all</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ACHIEVEMENTS ============ -->
+<section class="section">
+  <div class="container">
+    <div class="section-head center">
+      <span class="eyebrow">receipts, not promises</span>
+      <h2 class="h-section">Records worth <em>bragging about.</em></h2>
+    </div>
+
+    <div class="ach-grid">
+      <div class="ach">
+        <div class="ach-icon">🏆</div>
+        <h3>Best Marketing Institute 2025</h3>
+        <p>Awarded by the Siliguri Chamber of Commerce for industry-aligned outcomes.</p>
+        <div class="ach-stat"><span class="big">#1</span><span class="sml">in North Bengal</span></div>
+      </div>
+      <div class="ach">
+        <div class="ach-icon">💼</div>
+        <h3>Placement &amp; Freelance Outcomes</h3>
+        <p>92% of students either land jobs or earn freelance income within 6 months of graduation.</p>
+        <div class="ach-stat"><span class="big">92%</span><span class="sml">outcomes rate</span></div>
+      </div>
+      <div class="ach">
+        <div class="ach-icon">📈</div>
+        <h3>Live Ad Spend Handled</h3>
+        <p>Students collectively managed ₹1.2Cr+ in real client ad budgets through classroom projects.</p>
+        <div class="ach-stat"><span class="big">₹1.2Cr+</span><span class="sml">ad spend managed</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TESTIMONIALS ============ -->
+<section class="section" style="background:var(--ink-2)">
+  <div class="container">
+    <div class="section-head center">
+      <span class="eyebrow">unscripted</span>
+      <h2 class="h-section">What our grads are <em>actually</em> saying.</h2>
+    </div>
+
+    <div class="test-grid">
+      <div class="test">
+        <div class="test-quote">I went from editing reels for my cousin's bakery to running ads for three paying clients. The AI modules alone paid for the course 3× over.</div>
+        <div class="test-meta">
+          <div class="test-av" style="background:var(--lime)">R</div>
+          <div><div class="test-name">Riya Saha</div><div class="test-role">Freelancer · Batch 07</div></div>
+        </div>
+      </div>
+      <div class="test">
+        <div class="test-quote">Tiny classes + mentors who actually pick up your calls. I had a job offer before the capstone even ended.</div>
+        <div class="test-meta">
+          <div class="test-av" style="background:var(--green)">A</div>
+          <div><div class="test-name">Aayush Pradhan</div><div class="test-role">Performance Marketer · Batch 06</div></div>
+        </div>
+      </div>
+      <div class="test">
+        <div class="test-quote">I was scared this was going to be another "watch videos and figure it out" course. Nope — we ran live campaigns from week 2.</div>
+        <div class="test-meta">
+          <div class="test-av" style="background:var(--cream)">S</div>
+          <div><div class="test-name">Sneha Gurung</div><div class="test-role">Founder, Bloom. · Batch 05</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PRICING ============ -->
+<section class="section" id="pricing">
+  <div class="container">
+    <div class="section-head center">
+      <span class="eyebrow">pricing</span>
+      <h2 class="h-section">Pick a plan that <em>fits your hustle.</em></h2>
+      <p class="section-lead">EMI options available. Scholarships for 4 seats every batch — applications inside the form below.</p>
+    </div>
+
+    <div class="price-grid">
+      <div class="price">
+        <div class="price-tag">Starter</div>
+        <div class="price-name">Kickstart</div>
+        <div class="price-amount"><span class="amt">₹24,999</span><span class="per">one-time</span></div>
+        <ul>
+          <li>Core 6 modules</li>
+          <li>Recorded + live sessions</li>
+          <li>1 portfolio project</li>
+          <li>Community access</li>
+          <li>Certification</li>
+        </ul>
+        <a href="#enroll" class="btn btn-ghost">Get started</a>
+      </div>
+
+      <div class="price highlight">
+        <span class="price-badge">Most picked</span>
+        <div class="price-tag">Full Course</div>
+        <div class="price-name">Brand-Boss</div>
+        <div class="price-amount"><span class="amt">₹34,999</span><span class="per"><span class="strike" style="color:rgba(10,14,10,.5)">₹44,999</span> one-time</span></div>
+        <ul>
+          <li>All 12 modules</li>
+          <li>1:1 mentor calls</li>
+          <li>4 live brand projects</li>
+          <li>Meta + Google certifications</li>
+          <li>Placement &amp; freelance support</li>
+          <li>Lifetime alumni access</li>
+        </ul>
+        <a href="#enroll" class="btn btn-primary">Grab a seat →</a>
+      </div>
+
+      <div class="price">
+        <div class="price-tag">Agency Track</div>
+        <div class="price-name">Launchpad</div>
+        <div class="price-amount"><span class="amt">₹49,999</span><span class="per">one-time</span></div>
+        <ul>
+          <li>Everything in Brand-Boss</li>
+          <li>Agency incubation tracks</li>
+          <li>Client acquisition coaching</li>
+          <li>Dedicated business mentor</li>
+          <li>Pitch-deck &amp; legal templates</li>
+        </ul>
+        <a href="#enroll" class="btn btn-ghost">Apply</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section class="section" id="faq" style="background:var(--ink-2)">
+  <div class="container">
+    <div class="section-head center">
+      <span class="eyebrow">common questions</span>
+      <h2 class="h-section">Stuff people <em>actually ask.</em></h2>
+    </div>
+
+    <div class="faq-grid">
+      <details class="faq" open>
+        <summary>Do I need any prior marketing experience?</summary>
+        <div class="faq-body">Nope. We start from zero — most of our students come in with zero prior experience and leave with a live brand portfolio and paying clients.</div>
+      </details>
+      <details class="faq">
+        <summary>Is this online, offline, or hybrid?</summary>
+        <div class="faq-body">Both. We run a physical campus in Siliguri for offline batches, and a fully remote track for students outside the region. All sessions are recorded either way.</div>
+      </details>
+      <details class="faq">
+        <summary>How many hours per week should I commit?</summary>
+        <div class="faq-body">Plan for 8–10 hours per week including live classes (3–4 hrs) + project work. It's designed to fit around a job or college.</div>
+      </details>
+      <details class="faq">
+        <summary>Do you guarantee a job?</summary>
+        <div class="faq-body">We don't promise jobs (nobody honest can) — but we do run placement drives, hiring partner intros, mock interviews, and freelance client-landing coaching. 92% of students have outcomes in 6 months.</div>
+      </details>
+      <details class="faq">
+        <summary>What tools and software are included?</summary>
+        <div class="faq-body">Meta Ads Manager, Google Ads, GA4, WordPress, Elementor, Capcut, Canva Pro, ChatGPT, Claude, Midjourney, SEMrush (student access), Looker Studio, Mailchimp — and more as we add them.</div>
+      </details>
+      <details class="faq">
+        <summary>Is there an EMI or scholarship option?</summary>
+        <div class="faq-body">Yes — 3 and 6-month no-cost EMIs through our finance partner. Plus 4 need-based scholarships every batch. Apply inside the enrollment form below.</div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT / ENROLL ============ -->
+<section class="section" id="enroll">
+  <div class="container">
+    <div class="contact">
+      <div class="contact-grid">
+        <div>
+          <h2>Let's get you <em>enrolled</em>.</h2>
+          <p>Drop your details — our admissions team will call you within 24 hours with seat availability, EMI options, and scholarship eligibility.</p>
+
+          <div class="contact-info">
+            <div><div class="ci-ico">📍</div><div>Sevoke Road, Siliguri, West Bengal</div></div>
+            <div><div class="ci-ico">📞</div><div>+91 98000 12345</div></div>
+            <div><div class="ci-ico">✉️</div><div>hello@braandschool.com</div></div>
+          </div>
+        </div>
+
+        <form class="form" onsubmit="event.preventDefault();this.querySelector('.btn').textContent='✓  We\\'ll call you soon';">
+          <h3>Apply for June batch</h3>
+          <p class="sub">Only 18 seats. Takes 40 seconds.</p>
+
+          <div class="field"><label>Full name</label><input type="text" required placeholder="e.g. Riya Saha"/></div>
+          <div class="field"><label>Phone (WhatsApp)</label><input type="tel" required placeholder="+91 9800 000 000"/></div>
+          <div class="field"><label>Email</label><input type="email" required placeholder="you@email.com"/></div>
+          <div class="field">
+            <label>Which plan?</label>
+            <select required>
+              <option>Brand-Boss (most picked)</option>
+              <option>Kickstart</option>
+              <option>Launchpad</option>
+              <option>Not sure yet — call me</option>
+            </select>
+          </div>
+          <div class="field">
+            <label>Anything we should know? (optional)</label>
+            <textarea placeholder="Goals, questions, scholarships..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary">Apply now →</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="foot">
+  <div class="container">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <div class="logo"><span class="logo-dot"></span>BRAAND<span style="color:var(--lime)">.</span>SCHOOL</div>
+        <p>Siliguri's job-oriented school for branding, business, design &amp; marketing. Since 2021.</p>
+      </div>
+      <div>
+        <h5>Courses</h5>
+        <ul>
+          <li><a href="#">Business &amp; Marketing</a></li>
+          <li><a href="#">Graphic Design</a></li>
+          <li><a href="#">Video &amp; Motion</a></li>
+          <li><a href="#">Branding</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>School</h5>
+        <ul>
+          <li><a href="#">About us</a></li>
+          <li><a href="#">Student brands</a></li>
+          <li><a href="#">Blog</a></li>
+          <li><a href="#">Careers</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Say hi</h5>
+        <ul>
+          <li><a href="#">Instagram</a></li>
+          <li><a href="#">YouTube</a></li>
+          <li><a href="#">LinkedIn</a></li>
+          <li><a href="#">WhatsApp</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <div>© 2026 Braand School. Siliguri, India. All rights reserved.</div>
+      <div>Built with lime &amp; love 🟢</div>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
